@@ -1,6 +1,21 @@
-// filepath: /D:/GIST/Smart-AI-Resume-Analyzer/.gitignore
-__pycache__/
-*.py[cod]
+# Virtual Environment
 venv/
 env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Environment variables
 .env
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
